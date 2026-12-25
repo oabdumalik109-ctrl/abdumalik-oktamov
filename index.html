@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O‘zbekiston Tarixi va Sivilizatsiyasi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Kunduzgi / Tungi rejim -->
+  <input type="checkbox" id="theme-switch" class="theme-switch" aria-hidden="true">
+
+  <div class="page-wrapper">
+    <!-- Yuqori navigatsiya -->
+    <header class="navbar">
+      <div class="logo">UZB<span>HERITAGE</span></div>
+      <nav>
+        <a href="index.html" class="active">Bosh sahifa</a>
+        <a href="#places">Maskanlar</a>
+        <a href="#info">Ma’lumotlar</a>
+        <a href="contact.html">Band qilish & Aloqa</a>
+      </nav>
+      <label for="theme-switch" class="theme-btn">☀️ / 🌙 Rejim</label>
+    </header>
+
+    <!-- Bosh ekran (Hero) -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="badge">Buyuk Ipak Yo‘li va Ilmiy Meros</span>
+        <h1>Toshkent, Samarqand va <span>Imom al-Buxoriy</span> Sivilizatsiyasi</h1>
+        <p>O‘zbekistonning buyuk tarixiy obidalari, ilmiy-ma’rifiy markazlari, aniq lokatsiyalari va ziyorat uchun joy band qilish xizmati.</p>
+        <div class="hero-buttons">
+          <a href="#places" class="btn primary">Maskanlarni ko‘rish</a>
+          <a href="contact.html" class="btn secondary">Joy band qilish →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistika -->
+    <section class="stats-bar">
+      <div class="stat-item">
+        <h3>3+</h3>
+        <p>Asosiy sivilizatsiya markazi</p>
+      </div>
+      <div class="stat-item">
+        <h3>2000+</h3>
+        <p>Yillik boy tarix va madaniyat</p>
+      </div>
+      <div class="stat-item">
+        <h3>24/7</h3>
+        <p>Onlayn joy band qilish</p>
+      </div>
+    </section>
+
+    <!-- Tarixiy maskanlar bo'limi -->
+    <section id="places" class="section">
+      <div class="section-header">
+        <h2>Asosiy Sivilizatsiya Markazlari</h2>
+        <p>Rasm ustiga yoki «Lokatsiya» tugmasiga bosib manzil va telefon raqamlarni ko‘ring.</p>
+      </div>
+
+      <div class="cards-grid">
+
+        <!-- 1. Toshkent -->
+        <article class="card">
+          <a href="#loc-toshkent" class="card-image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShktaeu5p6ofaXYXP0AvyMZ3R6uMN9Q315G2R70lgbIQ&s=10" alt="Toshkent — Islom sivilizatsiyasi markazi">
+            <span class="city-tag">Toshkent</span>
+            <span class="img-loc-badge">📍 Lokatsiya</span>
+          </a>
+          <div class="card-body">
+            <div class="meta">
+              <span>📅 XVI–XXI asrlar</span>
+              <span>📍 Yunusobod tumani</span>
+            </div>
+            <h3>Toshkent — Islom Sivilizatsiyasi Markazi</h3>
+            <p>Toshkentning tarixiy va ma’rifiy markazi bo‘lib, boy madaniy meros, me’moriy obidalar va muzey eksponatlarini o‘z ichiga oladi.</p>
+            <div class="card-contact">
+              <span>📞 +998 71 200 00 01</span>
+            </div>
+            <div class="card-footer">
+              <a href="#loc-toshkent" class="detail-btn">Batafsil</a>
+              <a href="contact.html?joy=toshkent" class="btn primary small-btn">Joy band qilish</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Samarqand -->
+        <article class="card">
+          <a href="#loc-samarqand" class="card-image">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4yy_MmB1CXqyMhpHRo0RcodMy9JplCuu1OvmZoIgbZ9sO3FwiQIaPAivan6uxNi8rzFAilHJblM9PlUExBnfO2vo3VoZmBD0OTSeRskml5Rj0txLwwqNqAXlBSxQM7AdZvWfq4Koa58Eg=s1360-w1360-h1020-rw" alt="Samarqand — Registon maydoni">
+            <span class="city-tag">Samarqand</span>
+            <span class="img-loc-badge">📍 Lokatsiya</span>
+          </a>
+          <div class="card-body">
+            <div class="meta">
+              <span>📅 XV–XVII asrlar</span>
+              <span>📍 Shahar markazi</span>
+            </div>
+            <h3>Samarqand — Registon Maydoni</h3>
+            <p>Ulug‘bek, Sherdor va Tillakori madrasalaridan iborat jahonshumul me’moriy ansambl va Temuriylar davri ilm-fan markazi.</p>
+            <div class="card-contact">
+              <span>📞 +998 66 235 00 02</span>
+            </div>
+            <div class="card-footer">
+              <a href="#loc-samarqand" class="detail-btn">Batafsil</a>
+              <a href="contact.html?joy=samarqand" class="btn primary small-btn">Joy band qilish</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Imom al-Buxoriy -->
+        <article class="card">
+          <a href="#loc-buxoriy" class="card-image">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7ufj8GDgZApMv_fJxOKGimblJ3r3UPsU4hLiEj8CgNBSazLwnnIsceZyWkpdB26n5jx8FBBYTMviqJzBLsElwM4svOnAnff2VCYQJaXkLqQ98jl6Ds0KSkwHvvCrSkxXDB_KmWE3On0kIh=s1360-w1360-h1020-rw" alt="Imom al-Buxoriy majmuasi">
+            <span class="city-tag">Samarqand viloyati</span>
+            <span class="img-loc-badge">📍 Lokatsiya</span>
+          </a>
+          <div class="card-body">
+            <div class="meta">
+              <span>📅 IX asr / Majmua</span>
+              <span>📍 Payariq tumani</span>
+            </div>
+            <h3>Imom al-Buxoriy Majmuasi</h3>
+            <p>Buyuk muhaddis Imom al-Buxoriy xotirasiga bag‘ishlangan muqaddas ziyoratgoh, hadis ilmi maktabi va muzey majmuasi.</p>
+            <div class="card-contact">
+              <span>📞 +998 66 240 00 03</span>
+            </div>
+            <div class="card-footer">
+              <a href="#loc-buxoriy" class="detail-btn">Batafsil</a>
+              <a href="contact.html?joy=buxoriy" class="btn primary small-btn">Joy band qilish</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Qo'shimcha ma'lumotlar va jadval -->
+    <section id="info" class="section dark-section">
+      <div class="section-header">
+        <h2>Taqqoslash va Aloqa Ma’lumotlari</h2>
+        <p>Har bir maskanning manzili, ish vaqti va Google Maps havolasi.</p>
+      </div>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Maskan</th>
+              <th>Manzil</th>
+              <th>Ish vaqti</th>
+              <th>Telefon</th>
+              <th>Xarita</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Toshkent (Islom sivilizatsiyasi markazi)</strong></td>
+              <td>Toshkent shahri, Yunusobod tumani</td>
+              <td>09:00 – 19:00</td>
+              <td><a href="tel:+998712000001" class="map-link">+998 71 200 00 01</a></td>
+              <td><a href="https://maps.google.com/?q=Yunusabad+District+Tashkent" target="_blank" rel="noopener" class="detail-btn">🗺️ Ochish →</a></td>
+            </tr>
+            <tr>
+              <td><strong>Samarqand (Registon)</strong></td>
+              <td>Registon ko‘chasi, shahar markazi</td>
+              <td>08:00 – 20:00</td>
+              <td><a href="tel:+998662350002" class="map-link">+998 66 235 00 02</a></td>
+              <td><a href="https://maps.google.com/?q=Registan+Samarkand" target="_blank" rel="noopener" class="detail-btn">🗺️ Ochish →</a></td>
+            </tr>
+            <tr>
+              <td><strong>Imom al-Buxoriy majmuasi</strong></td>
+              <td>Payariq tumani, Hartang qishlog‘i</td>
+              <td>07:00 – 21:00</td>
+              <td><a href="tel:+998662400003" class="map-link">+998 66 240 00 03</a></td>
+              <td><a href="https://maps.google.com/?q=Imam+al-Bukhari+Memorial+Complex" target="_blank" rel="noopener" class="detail-btn">🗺️ Ochish →</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Qo'shimcha qulayliklar -->
+    <section class="section">
+      <div class="tips-grid">
+        <div class="tip-card">
+          <div class="tip-icon">🕌</div>
+          <h4>Gid xizmati</h4>
+          <p>O‘zbek, rus va ingliz tillarida tajribali tarixchi gidlar xizmat ko‘rsatadi.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">🚄</div>
+          <h4>Qulay transport</h4>
+          <p>Toshkent – Samarqand yo‘nalishida tezyurar poyezd va transfer xizmati mavjud.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">🎟️</div>
+          <h4>Oldindan band qilish</h4>
+          <p>Keyingi sahifaga o‘tib, o‘zingizga qulay sana va odam sonini belgilang.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal oynalar (Lokatsiya) -->
+    <div id="loc-toshkent" class="modal">
+      <a href="#places" class="modal-backdrop"></a>
+      <div class="modal-content">
+        <a href="#places" class="modal-close">✕</a>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShktaeu5p6ofaXYXP0AvyMZ3R6uMN9Q315G2R70lgbIQ&s=10" alt="Toshkent" class="modal-img">
+        <div class="modal-body">
+          <span class="badge">Toshkent lokatsiyasi</span>
+          <h3>Toshkent — Islom Sivilizatsiyasi Markazi</h3>
+          <p class="modal-location">📍 Toshkent shahri, Yunusobod tumani</p>
+          <p class="modal-location">📞 Telefon: +998 71 200 00 01</p>
+          <p class="modal-desc">Bu maskanda qadimiy qo‘lyozmalar, noyob me’moriy obidalar va tarixiy muzey eksponatlari joylashgan.</p>
+          <div class="hero-buttons">
+            <a href="https://maps.google.com/?q=Yunusabad+District+Tashkent" target="_blank" rel="noopener" class="btn primary">Google Maps</a>
+            <a href="contact.html?joy=toshkent" class="btn secondary">Joy band qilish</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="loc-samarqand" class="modal">
+      <a href="#places" class="modal-backdrop"></a>
+      <div class="modal-content">
+        <a href="#places" class="modal-close">✕</a>
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4yy_MmB1CXqyMhpHRo0RcodMy9JplCuu1OvmZoIgbZ9sO3FwiQIaPAivan6uxNi8rzFAilHJblM9PlUExBnfO2vo3VoZmBD0OTSeRskml5Rj0txLwwqNqAXlBSxQM7AdZvWfq4Koa58Eg=s1360-w1360-h1020-rw" alt="Samarqand" class="modal-img">
+        <div class="modal-body">
+          <span class="badge">Samarqand lokatsiyasi</span>
+          <h3>Registon Maydoni</h3>
+          <p class="modal-location">📍 Samarqand shahri, Registon ko‘chasi</p>
+          <p class="modal-location">📞 Telefon: +998 66 235 00 02</p>
+          <p class="modal-desc">Ulug‘bek, Sherdor va Tillakori madrasalari — Sharq uyg‘onish davrining eng mashhur durdonasi.</p>
+          <div class="hero-buttons">
+            <a href="https://maps.google.com/?q=Registan+Samarkand" target="_blank" rel="noopener" class="btn primary">Google Maps</a>
+            <a href="contact.html?joy=samarqand" class="btn secondary">Joy band qilish</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="loc-buxoriy" class="modal">
+      <a href="#places" class="modal-backdrop"></a>
+      <div class="modal-content">
+        <a href="#places" class="modal-close">✕</a>
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7ufj8GDgZApMv_fJxOKGimblJ3r3UPsU4hLiEj8CgNBSazLwnnIsceZyWkpdB26n5jx8FBBYTMviqJzBLsElwM4svOnAnff2VCYQJaXkLqQ98jl6Ds0KSkwHvvCrSkxXDB_KmWE3On0kIh=s1360-w1360-h1020-rw" alt="Imom al-Buxoriy" class="modal-img">
+        <div class="modal-body">
+          <span class="badge">Payariq lokatsiyasi</span>
+          <h3>Imom al-Buxoriy Majmuasi</h3>
+          <p class="modal-location">📍 Samarqand viloyati, Payariq tumani, Hartang</p>
+          <p class="modal-location">📞 Telefon: +998 66 240 00 03</p>
+          <p class="modal-desc">Buyuk muhaddis maqbarasi, keng masjid va ziyoratchilar uchun barcha sharoitlar yaratilgan maskan.</p>
+          <div class="hero-buttons">
+            <a href="https://maps.google.com/?q=Imam+al-Bukhari+Memorial+Complex" target="_blank" rel="noopener" class="btn primary">Google Maps</a>
+            <a href="contact.html?joy=buxoriy" class="btn secondary">Joy band qilish</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>&copy; 2026 UZB HERITAGE | Barcha huquqlar himoyalangan</p>
+    </footer>
+  </div>
+
+</body>
+</html>

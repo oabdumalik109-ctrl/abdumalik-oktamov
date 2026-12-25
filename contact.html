@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joy Band Qilish va Aloqa — UZB HERITAGE</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="contact.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Kunduzgi / Tungi rejim -->
+  <input type="checkbox" id="theme-switch" class="theme-switch" aria-hidden="true">
+
+  <div class="page-wrapper">
+    <!-- Yuqori navigatsiya -->
+    <header class="navbar">
+      <div class="logo">UZB<span>HERITAGE</span></div>
+      <nav>
+        <a href="index.html">Bosh sahifa</a>
+        <a href="index.html#places">Maskanlar</a>
+        <a href="index.html#info">Ma’lumotlar</a>
+        <a href="contact.html" class="active">Band qilish & Aloqa</a>
+      </nav>
+      <label for="theme-switch" class="theme-btn">☀️ / 🌙 Rejim</label>
+    </header>
+
+    <section class="section">
+      <div class="section-header">
+        <span class="badge">Ziyorat va Sayohat</span>
+        <h1>Joy Band Qilish va Bog‘lanish</h1>
+        <p>O‘zingizga qulay maskanni tanlang, sana va telefon raqamingizni qoldiring — biz siz bilan bog‘lanamiz.</p>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Chap tomon: Joy band qilish formasi -->
+        <div class="booking-card">
+          <h2>🎟️ Joy band qilish</h2>
+          <form class="contact-form">
+            <label for="full-name">Ism va familiyangiz</label>
+            <input id="full-name" type="text" placeholder="Masalan: Azizbek Karimov" required>
+
+            <label for="phone">Telefon raqamingiz</label>
+            <input id="phone" type="tel" placeholder="+998 90 123 45 67" required>
+
+            <label for="destination">Sivilizatsiya maskanini tanlang</label>
+            <select id="destination" required>
+              <option value="Toshkent — Islom sivilizatsiyasi markazi">Toshkent — Islom sivilizatsiyasi markazi</option>
+              <option value="Samarqand — Registon maydoni">Samarqand — Registon maydoni</option>
+              <option value="Imom al-Buxoriy majmuasi">Imom al-Buxoriy majmuasi (Payariq)</option>
+              <option value="Barcha 3 ta maskan (To‘liq tur)">Barcha 3 ta maskan (To‘liq tur)</option>
+            </select>
+
+            <div class="form-row">
+              <div>
+                <label for="visit-date">Sana</label>
+                <input id="visit-date" type="date" required>
+              </div>
+              <div>
+                <label for="guests">Kishi soni</label>
+                <input id="guests" type="number" min="1" max="50" value="2" required>
+              </div>
+            </div>
+
+            <label for="notes">Qo‘shimcha istaklar</label>
+            <textarea id="notes" rows="3" placeholder="Gid kerakmi, transport bormi yoki boshqa izoh..."></textarea>
+
+            <button type="submit" class="btn primary full-btn">Arizani yuborish</button>
+          </form>
+        </div>
+
+        <!-- O'ng tomon: Lokatsiyalar va Telefon raqamlar -->
+        <div class="info-side">
+          <div class="loc-card">
+            <h3>📍 Toshkent — Hazrati Imom</h3>
+            <p>Manzil: Olmazor tumani, Qorasaroy ko‘chasi</p>
+            <p>Telefon: <a href="tel:+998712000001">+998 71 200 00 01</a></p>
+            <a href="https://maps.google.com/?q=Hazrati+Imam+Complex+Tashkent" target="_blank" rel="noopener" class="detail-btn">Xaritada ochish →</a>
+          </div>
+
+          <div class="loc-card">
+            <h3>📍 Samarqand — Registon</h3>
+            <p>Manzil: Registon ko‘chasi, shahar markazi</p>
+            <p>Telefon: <a href="tel:+998662350002">+998 66 235 00 02</a></p>
+            <a href="https://maps.google.com/?q=Registan+Samarkand" target="_blank" rel="noopener" class="detail-btn">Xaritada ochish →</a>
+          </div>
+
+          <div class="loc-card">
+            <h3>📍 Imom al-Buxoriy majmuasi</h3>
+            <p>Manzil: Payariq tumani, Hartang qishlog‘i</p>
+            <p>Telefon: <a href="tel:+998662400003">+998 66 240 00 03</a></p>
+            <a href="https://maps.google.com/?q=Imam+al-Bukhari+Memorial+Complex" target="_blank" rel="noopener" class="detail-btn">Xaritada ochish →</a>
+          </div>
+
+          <a href="index.html" class="btn secondary full-btn" style="text-align: center;">← Bosh sahifaga qaytish</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 UZB HERITAGE | Barcha huquqlar himoyalangan</p>
+    </footer>
+  </div>
+
+</body>
+</html>
